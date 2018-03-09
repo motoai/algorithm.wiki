@@ -1,6 +1,6 @@
-**# Sliding window**
-**# suffix sum**
-**# Two pointers**:
+#**Sliding window**
+#**suffix sum**
+#**Two pointers**:
 1. Two pointers can be used to move/remove/reverse elements in an array or string.
 2. Two pointers are an effective technique which is typically used for searching pairs in a sorted arrays.
 3. Some single linkedList problems can be easily resolved by two pointers.
