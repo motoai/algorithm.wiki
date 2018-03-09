@@ -13,8 +13,8 @@ We can think like this. For an array [0 0 0 2 1], the first position should be t
 
 void moveZeroes(vector<int>& nums) {
     for (int zeroIndex = 0, cur = 0; cur < nums.size(); cur++) {
-        **if** (nums[cur] != 0) {
-            **swap**(nums[zeroIndex++], nums[cur]);
+        if (nums[cur] != 0) {
+            swap(nums[zeroIndex++], nums[cur]);
         }
     }
 }
